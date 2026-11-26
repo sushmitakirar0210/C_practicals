@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main() {
+    int readings[5], i, sum = 0;
+
+    printf("Enter 5 sensor readings:\n");
+    for (i = 0; i < 5; i++) {
+        scanf("%d", &readings[i]);
+        sum += readings[i];
+    }
+
+    printf("Total Sum = %d\n", sum);
+    if (sum > 200) {
+        printf("Over Limit\n");
+    }
+    return 0;
+}
